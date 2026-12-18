@@ -1,0 +1,36 @@
+[
+  {
+    "region":"Калининградская область",
+    "name":"Калининград",
+    "asOf":"1 июля 2026",
+    "labour":268.8,
+    "registered":839,
+    "regRate":0.3,
+    "history":{
+      "orgStaff":[[2022,114.3]],
+      "payLarge":[[2021,53855.9],[2022,59026.1],[2023,67801.2],[2024,80295.6],[2025,94554.8]],
+      "payHalf":[[2025,87909.7],[2026,99228.7]],
+      "registeredJan":[[2023,1804],[2024,1085],[2025,630],[2026,857]]
+    },
+    "references":{
+      "orgStaff":[
+        ["2022","https://www.klgd.ru/city/pasport_122023.pdf#page=21"],
+        ["2023","https://www.klgd.ru/city/pasport_2023.pdf#page=20"],
+        ["2024","https://www.klgd.ru/city/pasport_goroda_2026.pdf#page=21"]
+      ],
+      "payLarge":[
+        ["2021–2022","https://www.klgd.ru/activity/economy/results/itogi_2022.pdf#page=9"],
+        ["2023","https://www.klgd.ru/activity/economy/results/itogi_2023.pdf#page=7"],
+        ["2024–2025"]
+      ],
+      "payHalf":[["2025–2026"]],
+      "registeredJan":[
+        ["2023","https://www.klgd.ru/city/pasport_122023.pdf#page=21"],
+        ["2024–2025","https://www.klgd.ru/city/pasport_goroda_2026.pdf#page=27"],
+        ["2026"]
+      ]
+    },
+    "source":"https://www.klgd.ru/activity/economy/planirovaniye/prognoz/otkorrekt_prognoz2026_2031.pdf#page=10",
+    "publisher":"Администрация Калининграда"
+  }
+]

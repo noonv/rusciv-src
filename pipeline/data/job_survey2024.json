@@ -1,0 +1,170 @@
+[
+  {
+    "region": "Вологодская область",
+    "source": "https://35.rosstat.gov.ru/storage/mediabank/1-Т%20проф%202024%20на%20сайт.pdf#page=1",
+    "staff": {
+      "all": 213185,
+      "manager": 16572,
+      "specialist": 54490,
+      "technician": 23311,
+      "clerk": 11039,
+      "service": 17259,
+      "farmer": 1776,
+      "worker": 33596,
+      "driver": 36522,
+      "labourer": 18621
+    },
+    "vacancies": {
+      "all": 20947,
+      "manager": 1737,
+      "specialist": 3935,
+      "technician": 1355,
+      "clerk": 662,
+      "service": 1090,
+      "farmer": 160,
+      "worker": 5604,
+      "driver": 3600,
+      "labourer": 2805
+    }
+  },
+  {
+    "region": "Кировская область",
+    "source": "https://43.rosstat.gov.ru/storage/mediabank/Численность%20и%20потребность%20организаций%20в%20работниках%20по%20профессиональным%20группам(3).html",
+    "staff": {
+      "all": 216034,
+      "manager": 16373,
+      "specialist": 50322,
+      "technician": 24523,
+      "clerk": 8982,
+      "service": 21193,
+      "farmer": 3556,
+      "worker": 36408,
+      "driver": 27740,
+      "labourer": 26937
+    },
+    "vacancies": {
+      "all": 13008,
+      "manager": 469,
+      "specialist": 2869,
+      "technician": 1215,
+      "clerk": 609,
+      "service": 910,
+      "farmer": 323,
+      "worker": 3479,
+      "driver": 1783,
+      "labourer": 1352
+    }
+  },
+  {
+    "region": "Камчатский край",
+    "source": "https://41.rosstat.gov.ru/storage/mediabank/1.30.4%202024.pdf#page=1",
+    "staff": {
+      "all": 66214,
+      "manager": 5422,
+      "specialist": 16962,
+      "technician": 10201,
+      "clerk": 1967,
+      "service": 6121,
+      "farmer": 429,
+      "worker": 7318,
+      "driver": 9501,
+      "labourer": 8293
+    },
+    "vacancies": {
+      "all": 8927,
+      "manager": 327,
+      "specialist": 1556,
+      "technician": 725,
+      "clerk": 177,
+      "service": 567,
+      "farmer": 604,
+      "worker": 3103,
+      "driver": 1034,
+      "labourer": 834
+    }
+  },
+  {
+    "region": "Хабаровский край",
+    "source": "https://27.rosstat.gov.ru/storage/mediabank/Списочная%20численность%20работников%20и%20потребность%20организаций%20по%20базовым%20профессиональным%20группам%20ХК.htm",
+    "staff": {
+      "all": 249353,
+      "manager": 21425,
+      "specialist": 63972,
+      "technician": 29097,
+      "clerk": 10806,
+      "service": 22960,
+      "farmer": 2079,
+      "worker": 38638,
+      "driver": 30966,
+      "labourer": 29411
+    },
+    "vacancies": {
+      "all": 25240,
+      "manager": 1922,
+      "specialist": 5542,
+      "technician": 2234,
+      "clerk": 680,
+      "service": 1369,
+      "farmer": 417,
+      "worker": 6195,
+      "driver": 3731,
+      "labourer": 3150
+    }
+  },
+  {
+    "region": "Магаданская область",
+    "source": "https://27.rosstat.gov.ru/storage/mediabank/Списочная%20численность%20работников%20и%20потребность%20организаций%20по%20базовым%20профессиональным%20группам.htm",
+    "staff": {
+      "all": 40729,
+      "manager": 3303,
+      "specialist": 9820,
+      "technician": 5088,
+      "clerk": 1849,
+      "service": 2315,
+      "farmer": 43,
+      "worker": 4487,
+      "driver": 8210,
+      "labourer": 5614
+    },
+    "vacancies": {
+      "all": 4857,
+      "manager": 217,
+      "specialist": 937,
+      "technician": 546,
+      "clerk": 194,
+      "service": 197,
+      "farmer": 5,
+      "worker": 841,
+      "driver": 1106,
+      "labourer": 814
+    }
+  },
+  {
+    "region": "Чукотский АО",
+    "source": "https://27.rosstat.gov.ru/storage/mediabank/Списочная%20численность%20работников%20и%20потребность%20организаций%20по%20базовым%20профессиональным%20группам%20ЧАО(1).htm",
+    "staff": {
+      "all": 25514,
+      "manager": 2689,
+      "specialist": 4648,
+      "technician": 2989,
+      "clerk": 974,
+      "service": 1700,
+      "farmer": 479,
+      "worker": 3658,
+      "driver": 6147,
+      "labourer": 2230
+    },
+    "vacancies": {
+      "all": 3513,
+      "manager": 204,
+      "specialist": 613,
+      "technician": 473,
+      "clerk": 88,
+      "service": 211,
+      "farmer": 52,
+      "worker": 854,
+      "driver": 728,
+      "labourer": 290
+    }
+  }
+]
